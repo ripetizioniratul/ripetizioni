@@ -8,7 +8,7 @@
 <style>
 :root{color-scheme:dark;--sfondo:#0a0a0a;--testo:#f2f2f2;--tenue:#a3a3a3;--linea:#2a2a2a}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scrollbar-gutter:stable;overflow-y:scroll}
 body{margin:0;background:var(--sfondo);color:var(--testo);font:17px/1.65 "Inter",system-ui,sans-serif}
 header,main{max-width:820px;margin:0 auto;padding-left:24px;padding-right:24px}
 header{padding-top:96px;padding-bottom:64px}
@@ -46,7 +46,7 @@ main a{color:var(--testo)}
 
   <h2 id="prenota">Prenota</h2>
   <p>Scegli giorno e ora, poi scrivi la materia, l’argomento e se hai degli appunti.</p>
-  <div style="width:100%;min-height:600px;overflow:auto" id="my-cal-inline-ripetizioni-1-ora"></div>
+  <div style="width:100%;overflow:hidden" id="my-cal-inline-ripetizioni-1-ora"></div>
   <p>Il calendario non si vede? <a href="https://cal.com/ratulislam-ob7vbk/ripetizioni-1-ora" target="_blank" rel="noopener">Prenota da qui</a>.</p>
 <script>
 (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
