@@ -3,53 +3,49 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ripetizioni</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<title>Ripetizioni con Ratul Islam</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--sfondo:#0a0a0a;--testo:#f2f2f2;--tenue:#a3a3a3;--linea:#2a2a2a}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--sfondo);color:var(--testo);font:17px/1.65 "Inter",system-ui,sans-serif}
-header,main{max-width:820px;margin:0 auto;padding-left:24px;padding-right:24px}
-header{padding-top:96px;padding-bottom:64px}
-h1{font-size:clamp(36px,7vw,60px);line-height:1.1;letter-spacing:-.03em;font-weight:600;margin:0 0 24px}
-header p{max-width:32em;color:var(--tenue)}
-.bottone{display:inline-block;margin-top:12px;background:var(--testo);color:var(--sfondo);padding:12px 26px;border-radius:6px;font-weight:600;text-decoration:none}
-main{padding-bottom:80px}
-h2{font-size:22px;font-weight:600;margin:0;padding:56px 0 20px}
-h2::before{content:"";display:block;height:1px;margin-bottom:48px;background:linear-gradient(90deg,transparent,#777,transparent)}
-main>p{color:var(--tenue)}
-small{color:var(--tenue)}
-main a:not(.bottone){color:var(--testo)}
-.prezzi{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.prezzi div{border:1px solid var(--linea);border-radius:10px;padding:24px}
-.prezzi h3{margin:0;font-size:18px;font-weight:600}
-.prezzi strong{display:block;font-size:56px;font-weight:600;letter-spacing:-.03em}
-.prezzi span{color:var(--tenue)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#f4f7ff;color:#14213d;font:18px/1.6 Figtree,system-ui,sans-serif}
+h1,h2{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.08;margin:0 0 20px}
+h1{font-size:clamp(2.6rem,9vw,5rem);max-width:12ch}h2{font-size:2.2rem}
+.w{max-width:820px;margin:0 auto;padding:0 22px}
+header{background:#2438a6;color:#fff;padding:72px 0 84px;border-radius:0 0 48px 48px}
+header p{max-width:34em}
+.btn{display:inline-block;background:#ffd84d;color:#14213d;font-weight:600;padding:14px 28px;border-radius:99px;text-decoration:none;margin-top:12px}
+a{color:inherit}a:focus-visible{outline:3px solid #e8590c;outline-offset:3px}
+section{padding-top:72px}
+.prezzi{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.p{background:#fff;border:2px solid #14213d;border-radius:20px;padding:24px;box-shadow:6px 6px 0 #14213d}
+.p+.p{background:#ffd84d}
+.p strong{display:block;font:700 3.4rem/1.1 "Bricolage Grotesque",sans-serif}
+iframe{width:100%;height:680px;border:0;border-radius:20px;background:#fff}
+footer{margin-top:72px;background:#14213d;color:#fff;padding:48px 0;overflow-wrap:anywhere}
 </style>
 </head>
 <body>
-<header>
-  <h1>Ripetizioni per qualsiasi materia</h1>
-  <p>Sono Ratul Islam, studente di informatica all’ITIS. Dimmi cosa non ti torna e lo affrontiamo insieme.</p>
-  <p><a class="bottone" href="#prenota">Prenota una lezione</a></p>
-</header>
-<main>
+<header><div class="w">
+<h1>Non ti torna qualcosa? Risolviamola insieme.</h1>
+<p>Sono Ratul Islam, studio informatica all’ITIS. Dimmi dove ti sei bloccato: ripartiamo da lì, con calma e un passo alla volta.</p>
+<a class="btn" href="#prenota">Prenota una lezione</a>
+</div></header>
 
-  <h2>Prezzi</h2>
-  <div class="prezzi">
-    <div><h3>In settimana</h3><strong>10 €</strong><span>all’ora</span></div>
-    <div><h3>Weekend</h3><strong>15 €</strong><span>all’ora, sabato e domenica</span></div>
-  </div>
-  <p>Puoi prenotare fino a 4 ore di fila.</p>
+<main class="w">
+<section><h2>Quanto costa</h2>
+<div class="prezzi">
+<div class="p">In settimana<strong>10 €</strong>all’ora</div>
+<div class="p">Sabato e domenica<strong>15 €</strong>all’ora</div>
+</div>
+<p>Se ti serve più tempo, puoi prenotare fino a 4 ore di fila.</p></section>
 
-  <h2 id="prenota">Prenota</h2>
-  <p>Scegli giorno e ora, poi scrivi la materia, l’argomento e se hai degli appunti.</p>
-  <iframe src="https://cal.com/ratulislam-ob7vbk/ripetizioni-1-ora?embed=true&theme=dark&layout=month_view" title="Calendario delle prenotazioni" style="width:100%;height:760px;border:0"></iframe>
-  <p>Il calendario non si vede? <a href="https://cal.com/ratulislam-ob7vbk/ripetizioni-1-ora" target="_blank" rel="noopener">Prenota da qui</a>.</p>
-
-  <h2>Contatti</h2>
-  <p>Scrivimi a <a href="mailto:ripetizioniratul@gmail.com">ripetizioniratul@gmail.com</a>. Se hai degli appunti, mandameli qui prima della lezione.</p>
+<section id="prenota"><h2>Scegli quando</h2>
+<p>Seleziona giorno e ora, poi indica materia, argomento e se hai degli appunti.</p>
+<iframe src="https://cal.com/ratulislam-ob7vbk/ripetizioni-1-ora" title="Calendario per prenotare" loading="lazy"></iframe>
+<p>Il calendario non si vede? <a href="https://cal.com/ratulislam-ob7vbk/ripetizioni-1-ora">Aprilo in una nuova pagina</a>.</p></section>
 </main>
+
+<footer><div class="w"><h2>Hai degli appunti?</h2>
+<p>Mandameli prima della lezione, così arrivo preparato: <a href="mailto:ripetizioniratul@gmail.com">ripetizioniratul@gmail.com</a></p></div></footer>
 </body>
 </html>
